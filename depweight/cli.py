@@ -4,6 +4,7 @@ import argparse
 import sys
 from pathlib import Path
 
+from depweight import __version__
 from depweight.analyze import analyze_repo
 from depweight.report import to_console, to_json
 
@@ -28,6 +29,7 @@ def _cmd_analyze(args: argparse.Namespace) -> int:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="depweight")
+    parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     sub = parser.add_subparsers(dest="command", required=True)
 
     p_analyze = sub.add_parser("analyze", help="Cuánto se usa realmente cada dependencia declarada")
