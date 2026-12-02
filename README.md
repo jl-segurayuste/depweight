@@ -1,5 +1,6 @@
 # depweight
 
+[![PyPI](https://img.shields.io/pypi/v/depweight.svg)](https://pypi.org/project/depweight/)
 [![CI](https://github.com/jl-segurayuste/depweight/actions/workflows/ci.yml/badge.svg)](https://github.com/jl-segurayuste/depweight/actions/workflows/ci.yml)
 [![Python 3.11–3.15](https://img.shields.io/badge/python-3.11%20%E2%80%93%203.15-blue.svg)](https://github.com/jl-segurayuste/depweight/blob/main/pyproject.toml)
 [![Licencia MIT](https://img.shields.io/badge/licencia-MIT-green.svg)](https://github.com/jl-segurayuste/depweight/blob/main/LICENSE)
@@ -37,7 +38,9 @@ tienen un uso tan estrecho que merece la pena preguntarse si compensa.
 Todavía no está en PyPI:
 
 ```bash
-pip install git+https://github.com/jl-segurayuste/depweight.git
+pipx install depweight    # recomendado para herramientas de línea de comandos
+# o bien
+pip install depweight
 ```
 
 ## Uso
