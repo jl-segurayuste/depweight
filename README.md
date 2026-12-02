@@ -1,5 +1,9 @@
 # depweight
 
+[![CI](https://github.com/jl-segurayuste/depweight/actions/workflows/ci.yml/badge.svg)](https://github.com/jl-segurayuste/depweight/actions/workflows/ci.yml)
+[![Python 3.11–3.15](https://img.shields.io/badge/python-3.11%20%E2%80%93%203.15-blue.svg)](https://github.com/jl-segurayuste/depweight/blob/main/pyproject.toml)
+[![Licencia MIT](https://img.shields.io/badge/licencia-MIT-green.svg)](https://github.com/jl-segurayuste/depweight/blob/main/LICENSE)
+
 No solo el grafo de dependencias — cuánto se usa *realmente* cada una, para
 saber si de verdad la necesitas entera o solo hace falta una función suelta.
 
@@ -16,7 +20,7 @@ Total: 2 dependencia(s) de uso estrecho de 8 analizada(s).
 
 ## Así se ve
 
-![Salida de depweight sobre un proyecto de ejemplo](docs/img/demo.svg)
+![Salida de depweight sobre un proyecto de ejemplo](https://raw.githubusercontent.com/jl-segurayuste/depweight/main/docs/img/demo.svg)
 
 <sub>Ejecución real sobre una pequeña API con dependencias que apenas se usan (todos los datos son ficticios).</sub>
 

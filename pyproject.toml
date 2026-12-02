@@ -4,11 +4,33 @@ version = "0.1.4"
 description = "No solo el grafo de dependencias: cuanto se usa realmente cada una, para saber si de verdad la necesitas entera."
 readme = "README.md"
 license = "MIT"
+authors = [{ name = "José Luis Segura Yuste" }]
+keywords = ["developer-tools", "dependencies", "static-analysis"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Natural Language :: Spanish",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Software Development :: Quality Assurance",
+]
 requires-python = ">=3.11"
 dependencies = ["pydantic>=2.6", "packaging>=23.0"]
 
 [project.optional-dependencies]
 dev = ["pytest>=7.4", "ruff==0.17.6"]
+
+[project.urls]
+Homepage = "https://github.com/jl-segurayuste/depweight"
+Source = "https://github.com/jl-segurayuste/depweight"
+Issues = "https://github.com/jl-segurayuste/depweight/issues"
+Changelog = "https://github.com/jl-segurayuste/depweight/releases"
 
 [project.scripts]
 depweight = "depweight.cli:main"
