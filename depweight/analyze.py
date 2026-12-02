@@ -89,11 +89,11 @@ def analyze_repo(repo_path: Path, *, threshold: int = 3) -> list[DependencyUsage
 
         for candidate in candidates:
             top = candidate.split(".")[0]
-            per_file = module_usage.get(top)
-            if per_file is None:
+            file_counts = module_usage.get(top)
+            if file_counts is None:
                 continue
             matched.append(candidate)
-            for rel, count in per_file.items():
+            for rel, count in file_counts.items():
                 files_using[rel] = files_using.get(rel, 0) + count
                 total += count
 
