@@ -42,3 +42,16 @@ def test_analyze_threshold_personalizado(git_repo, capsys):
     commit_all(git_repo)
     rc = main(["analyze", str(git_repo), "--threshold", "10", "--fail-on-narrow"])
     assert rc == 1  # con threshold=10, 5 usos SI es narrow
+
+
+def test_analyze_ruta_inexistente_sale_2(tmp_path, capsys):
+    ruta = tmp_path / "no-existe"
+    assert main(["analyze", str(ruta)]) == 2
+    assert "no existe" in capsys.readouterr().err
+
+
+def test_analyze_con_un_fichero_sale_2(tmp_path, capsys):
+    fichero = tmp_path / "fichero.txt"
+    fichero.write_text("x")
+    assert main(["analyze", str(fichero)]) == 2
+    assert "no es un directorio" in capsys.readouterr().err

@@ -51,6 +51,7 @@ depweight analyze . --all                 # todas, incluidas las normales
 depweight analyze . --threshold 5         # umbral de "estrecho" (por defecto 3)
 depweight analyze . --json
 depweight analyze . --fail-on-narrow      # código de salida 1 si hay alguna
+                                          # código 2 si la ruta no existe o no es un directorio
 ```
 
 Lee `requirements.txt`/`pyproject.toml` para las dependencias declaradas, y
