@@ -1,7 +1,7 @@
 [project]
 name = "depweight"
 version = "0.1.6"
-description = "No solo el grafo de dependencias: cuanto se usa realmente cada una, para saber si de verdad la necesitas entera."
+description = "No solo el grafo de dependencias: cuenta los usos reales (vía AST) de cada dependencia declarada y marca las de uso estrecho."
 readme = "README.md"
 license = "MIT"
 authors = [{ name = "José Luis Segura Yuste" }]
